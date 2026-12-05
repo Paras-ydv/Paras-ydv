@@ -1,79 +1,54 @@
-<p align="center">
-  <img src="https://i.imgur.com/1ZvVkDc.gif" alt="Web Developer Banner" width="100%" />
-</p>
+<table>
+<tr>
+<td><strong>Software Engineer</strong> / Backend, Android and applied ML.</td>
+<td>
+<a href="https://parascodes.is-a.dev/">Portfolio</a> ·
+<a href="https://linkedin.com/in/parascodes">LinkedIn</a> ·
+<a href="https://x.com/parascodes">X</a> ·
+<a href="mailto:parasydv77@gmail.com">Email</a> ·
+<a href="https://resourcehive.dev">ResourceHive</a>
+</td>
+</tr>
+</table>
 
-<h1 align="center">Paras</h1>
-<p align="center"><b>Software Engineer</b> &nbsp;·&nbsp; Systems, Android and Applied ML</p>
+Building **[resourcehive.dev](https://resourcehive.dev)**<br>
+I build **backend systems, Android apps and AI agents**, and I like making hard things measurable.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=700&color=3B82F6&center=true&vCenter=true&width=640&height=40&lines=Google+Summer+of+Code+2026+%40+Catrobat;Samsung+R%26D+Intern;Ex-SDE+Intern+%40+NatWest+Group;Distributed+systems%2C+concurrency+and+applied+ML" alt="" />
-</p>
+▸ **Creator** · **[ResourceHive](https://resourcehive.dev)** · a hand-reviewed library of **290+ developer resources**, each scored on a 9-point rubric, plus **agent skills with safety reviews** and a **hackathon and program deadline calendar**<br>
+▸ **Google Summer of Code 2026** · **[Catrobat](https://github.com/Catrobat/Catroid)** · MQTT networking layer for Pocket Code (**1M+ installs**): multiplayer games and IoT blocks for non-programmers<br>
+▸ **R&D Intern** · **Samsung PRISM** · Wi-Fi RTT (IEEE 802.11mc) ranging · cut mean absolute error **31%** below the best analytical baseline<br>
+▸ **Ex-SDE Intern** · **NatWest Group** · built the Context Inference Engine of DORA, a multi-agent data-discovery system (lineage graphs, Leiden communities, grounded LLM inference)<br>
+▸ **Ex-SWE Intern** · **Revdau AI** · real-time voice agents with barge-in (Twilio → VAD → STT → streaming LLM → TTS)<br>
+▸ **Finalist** · **Smart India Hackathon 2025** · top 5 of 200+ teams nationwide<br>
+▸ **LeetCode Knight** · rating **1890** · 1,000+ problems · [profile](https://leetcode.com/u/parascodes/)<br>
+▸ **[Merged pull requests](https://github.com/search?q=author%3AParas-ydv+is%3Apr+is%3Amerged&type=pullrequests)** across Catrobat, AnkiDroid and others · Hacktoberfest top contributor · maintainer at Winter of Code
 
-<p align="center">
-  <a href="https://linkedin.com/in/parascodes"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/parascodes/"><img src="https://img.shields.io/badge/LeetCode-Knight%201890-FFA116?style=flat-square&logo=leetcode&logoColor=black" /></a>
-  <a href="mailto:parasydv77@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Paras-ydv&label=views&color=3B82F6&style=flat-square" alt="" />
-</p>
+Currently building **ResourceHive** and the **Pocket Code MQTT layer**.
 
-<!-- <img align="right" width="360" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="" /> -->
+**Tech Stack** ⚙️
+![Python](https://img.shields.io/badge/Python-1e2228?style=flat-square&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-1e2228?style=flat-square&logo=openjdk&logoColor=ED8B00)
+![Kotlin](https://img.shields.io/badge/Kotlin-1e2228?style=flat-square&logo=kotlin&logoColor=7F52FF)
+![C++](https://img.shields.io/badge/C++-1e2228?style=flat-square&logo=cplusplus&logoColor=00599C)
+![TypeScript](https://img.shields.io/badge/TypeScript-1e2228?style=flat-square&logo=typescript&logoColor=3178C6)
+![Next.js](https://img.shields.io/badge/Next.js-1e2228?style=flat-square&logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-1e2228?style=flat-square&logo=fastapi&logoColor=009688)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e2228?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Redis](https://img.shields.io/badge/Redis-1e2228?style=flat-square&logo=redis&logoColor=FF4438)
+![Docker](https://img.shields.io/badge/Docker-1e2228?style=flat-square&logo=docker&logoColor=2496ED)
+![AWS](https://img.shields.io/badge/AWS-1e2228?style=flat-square)
+![Android](https://img.shields.io/badge/Android-1e2228?style=flat-square&logo=android&logoColor=3DDC84)
+![PyTorch](https://img.shields.io/badge/PyTorch-1e2228?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![LangGraph](https://img.shields.io/badge/LangGraph-1e2228?style=flat-square&logo=langchain&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-1e2228?style=flat-square&logo=supabase&logoColor=3FCF8E)
+![MQTT](https://img.shields.io/badge/MQTT-1e2228?style=flat-square&logo=mqtt&logoColor=white)
 
-Computer Science and Business Systems undergrad at **BMS College of Engineering, Bengaluru** (CGPA 9.27, class of 2027).
+### Selected work
 
-Backend, Android and applied ML. So far I've been out-argued by a Wi-Fi radio, confidently lied to by an LLM, and stonewalled by a thread that refused to stop waiting. All three eventually lost.
+**[ResourceHive](https://resourcehive.dev)** · Next.js 16, Supabase, Cloudflare R2. Every pick has a published review and a Hive score; topic pages built for search and AI answer engines; an X bot ([@resourcehivebot](https://x.com/resourcehivebot)) that turns tags into review-queue entries.
 
-<br clear="both" />
+**[TestPilot AI](https://github.com/Paras-ydv/TestPilot_AI)** · an autonomous agent that tests web apps from live runtime behaviour, with no predefined scripts. An 8-node LangGraph pipeline drives Playwright; Qdrant memory carries learning across runs. Ships as a VS Code extension.
 
-## Currently
+**[wifi_rtt_measurement](https://github.com/Paras-ydv/wifi_rtt_measurement)** · research-grade Android app for device-to-device Wi-Fi RTT ranging, with live statistics and CSV export.
 
-**Google Summer of Code 2026** · *Catrobat* — building the MQTT networking layer for [Pocket Code](https://play.google.com/store/apps/details?id=org.catrobat.catroid), an open-source Android app with **1M+ installs**, adding two blocks that let non-programmers build multiplayer games and Home Assistant / IoT integrations.
-
-**Samsung PRISM** · *R&D Intern* — modelling **Wi-Fi RTT (IEEE 802.11mc)** ranging accuracy. Built the Android capture app, collected 599 ground-truth measurements, and cut mean absolute error **31%** below the strongest analytical baseline.
-
-**NatWest Group** · *Ex-SDE Intern* — **DORA**, a multi-agent system for enterprise data-product discovery. Owned the Context Inference Engine: lineage-graph traversal, Leiden community detection, and LLM domain inference behind grounding validation that rejects hallucinated entity IDs.
-
-**Revdau AI** · *Ex-SWE Intern* — real-time voice agents. Twilio media streams → VAD → STT → streaming LLM → TTS, with barge-in so the agent stops the instant you interrupt it.
-
-## Selected work
-
-**[TestPilot AI](https://github.com/Paras-ydv/TestPilot_AI)** — an autonomous agent that tests web applications from live runtime behaviour, with no predefined scripts. An 8-node LangGraph pipeline drives Playwright over discovered UI, network and console activity, with a Qdrant vector store that carries what it learned across runs. Ships as a VS Code extension.
-<sub>`TypeScript` · `LangGraph` · `Playwright` · `Qdrant`</sub>
-
-**[wifi_rtt_measurement](https://github.com/Paras-ydv/wifi_rtt_measurement)** — research-grade Android app for device-to-device Wi-Fi RTT ranging. Receiver/Publisher roles, live statistics, distance graphs, CSV export.
-<sub>`Kotlin` · `Android SDK` · `IEEE 802.11mc`</sub>
-
-## Also
-
-- **Smart India Hackathon 2025 Finalist** — top 5 of 200+ teams nationwide (Ministry of Education), credit-risk modelling with income verification for rural populations
-- **LeetCode Knight**, rating 1890 — 1000+ problems, 300+ day streak
-- **Hacktoberfest** top contributor · open-source maintainer at Winter of Code
-
-## Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,kotlin,cpp,c,ts,js,bash&perline=8" /><br/>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mongodb,redis,docker,aws,linux&perline=8" /><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,androidstudio,gradle,react,nextjs,tailwind&perline=8" />
-</p>
-
-<sub>Also: LangGraph · Qdrant · RAG · Federated Learning · Eclipse Paho MQTT · Playwright · Prometheus / Grafana</sub>
-
-## Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Paras-ydv&hide_border=true&background=0D1117&stroke=30363D&ring=3B82F6&fire=3B82F6&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=3B82F6&sideLabels=8B949E&dates=8B949E">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Paras-ydv&hide_border=true&background=FFFFFF&stroke=E5E7EB&ring=3B82F6&fire=3B82F6&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=3B82F6&sideLabels=57606A&dates=57606A">
-    <img src="https://streak-stats.demolab.com/?user=Paras-ydv&hide_border=true&background=0D1117&stroke=30363D&ring=3B82F6&fire=3B82F6&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=3B82F6&sideLabels=8B949E&dates=8B949E" height="165" alt="" />
-  </picture>
-</p>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Paras-ydv/Paras-ydv/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Paras-ydv/Paras-ydv/output/pacman-contribution-graph.svg">
-    <img alt="contribution graph" src="https://paras-ydv.github.io/Paras-ydv/pacman-contribution-graph.svg">
-  </picture>
-</div>
-
-<p align="center"><sub>Open to SDE roles and internships — <a href="mailto:parasydv77@gmail.com">parasydv77@gmail.com</a></sub></p>
+**[cp-mac](https://github.com/Paras-ydv/cp-mac)** · make GCC-only competitive programming code (`bits/stdc++.h`, pb_ds, rope) compile with Apple Clang on macOS.
