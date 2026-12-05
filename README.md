@@ -21,7 +21,6 @@ I build **backend systems, Android apps and AI agents**, and I like making hard 
 ▸ **Ex-SWE Intern** · **Revdau AI** · real-time voice agents with barge-in (Twilio → VAD → STT → streaming LLM → TTS)<br>
 ▸ **Finalist** · **Smart India Hackathon 2025** · top 5 of 200+ teams nationwide<br>
 ▸ **LeetCode Knight** · rating **1890** · 1,000+ problems · [profile](https://leetcode.com/u/parascodes/)<br>
-▸ **[Merged pull requests](https://github.com/search?q=author%3AParas-ydv+is%3Apr+is%3Amerged&type=pullrequests)** across Catrobat, AnkiDroid and others · Hacktoberfest top contributor · maintainer at Winter of Code
 
 Currently building **ResourceHive** and the **Pocket Code MQTT layer**.
 
